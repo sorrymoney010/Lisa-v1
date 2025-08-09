@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Next.js build output
+.next/
+
+# Environment variables (keep secrets safe)
+.env
+.env.local
+.env.*.local
+
+# macOS system files
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: editor directories and files
+.vscode/
+.idea/
