@@ -1,0 +1,23 @@
+[
+  {
+    "name": "10 Points",
+    "amount": 499,
+    "currency": "usd",
+    "description": "10 intimacy points",
+    "metadata": { "product_id": "10pts" }
+  },
+  {
+    "name": "25 Points",
+    "amount": 999,
+    "currency": "usd",
+    "description": "25 points – Unlock NSFW mode",
+    "metadata": { "product_id": "25pts" }
+  },
+  {
+    "name": "50 Points",
+    "amount": 1999,
+    "currency": "usd",
+    "description": "50 points – Full access + exclusive rewards",
+    "metadata": { "product_id": "50pts" }
+  }
+]
